@@ -1,0 +1,6 @@
+{
+  "name": "Industrial Product Intelligence Engine",
+  "description": "AI-powered tool that transforms raw, incomplete supplier product data and spec sheets into validated, conflict-resolved catalog entries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
