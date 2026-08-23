@@ -1,4 +1,4 @@
-import { processProductSpecifications } from "../src/server/productProcessor";
+import { processProductSpecifications } from "./_lib/productProcessor";
 
 export default async function handler(req: any, res: any) {
   // Set CORS headers
